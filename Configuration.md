@@ -6,7 +6,7 @@ Each section is a VPN gateway address, and `[*]` is a special section that defin
 
 ## Example
 
-```
+```ini
 [*]
 openconnect-args=<value>
 
