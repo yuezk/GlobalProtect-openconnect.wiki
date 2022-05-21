@@ -14,6 +14,17 @@ openconnect-args=<value>
 openconnect-args=--script=/path/to/vpnc-script
 ```
 
+Multi-line is supported for one option. For example:
+
+```ini
+[*]
+openconnect-args=--certificate ~/work/paloalto/mycert.pem
+        --servercert pin-sha256:y4vQpQl/w0NPJ4eKY11kC3jvg6Dvx0FzxYArz4/X6x0=
+        --script "vpn-slice 10.0.0.0/8 10.171.63.202 myvm1 mydev1 myub18 --domain mydomain.mydomain2.com"
+```
+
+Note: Tokens with spaces can be surrounded by double quotes; three consecutive double quotes represent the quote character itself.
+
 ## Options
 
 ### `openconnect-args`
