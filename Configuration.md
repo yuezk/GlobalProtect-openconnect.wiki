@@ -14,7 +14,7 @@ openconnect-args=<value>
 openconnect-args=--script=/path/to/vpnc-script
 ```
 
-Multi-line is supported for one option. For example:
+**Note**: The maximum length of each line is 200, so if your argument's length is longer than it, you should use the multi-line mode. For example:
 
 ```ini
 [*]
@@ -23,7 +23,7 @@ openconnect-args=--certificate ~/work/paloalto/mycert.pem
         --script "vpn-slice 10.0.0.0/8 10.171.63.202 myvm1 mydev1 myub18 --domain mydomain.mydomain2.com"
 ```
 
-Note: Tokens with spaces can be surrounded by double quotes; three consecutive double quotes represent the quote character itself.
+**Note**: Tokens with spaces can be surrounded by double quotes; three consecutive double quotes represent the quote character itself.
 
 ## Options
 
