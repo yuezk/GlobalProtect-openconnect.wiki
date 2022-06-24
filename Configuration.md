@@ -11,7 +11,7 @@ Each section is a VPN gateway address, and `[*]` is a special section that defin
 openconnect-args=<value>
 
 [vpn1.company.com]
-openconnect-args=--script=/path/to/vpnc-script
+openconnect-args=--servercert pin-sha256:y4vQpQl/w0NPJ4eKY11kC3jvg6Dvx0FzxYArz4/X6x0=
 ```
 
 **Note**: The maximum length of each line is 200, so if your argument's length is longer than it, you should use the multi-line mode. For example:
