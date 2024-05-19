@@ -1,5 +1,7 @@
 ## Description
 
+**Note: This page is for 1.x only**.
+
 Configuration file: `/etc/gpservice/gp.conf`.
 
 Each section is a VPN gateway address, and `[*]` is a special section that defines the default configuration.
