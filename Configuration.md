@@ -1,6 +1,7 @@
 ## Description
 
-**Note: This page is for 1.x only**.
+> [!Note]
+> This page is for gpclient 1.x only.
 
 Configuration file: `/etc/gpservice/gp.conf`.
 
