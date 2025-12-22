@@ -3,6 +3,10 @@
 > [!Note]
 > This page is for gpclient 1.x only.
 
+<center>
+<img width="300" alt="GlobalProtect-openconnect" src="https://github.com/user-attachments/assets/7e818ef5-7936-4e11-ac9c-85d671dbce23" />
+</center>
+
 Configuration file: `/etc/gpservice/gp.conf`.
 
 Each section is a VPN gateway address, and `[*]` is a special section that defines the default configuration.
@@ -33,3 +37,6 @@ openconnect-args=--certificate ~/work/paloalto/mycert.pem
 ### `openconnect-args`
 
 Extra parameters that passed to the `openconnect` command.
+
+
+
