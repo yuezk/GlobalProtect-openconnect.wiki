@@ -3,9 +3,9 @@
 > [!Note]
 > This page is for gpclient 1.x only.
 
-<center>
-<img width="300" alt="GlobalProtect-openconnect" src="https://github.com/user-attachments/assets/7e818ef5-7936-4e11-ac9c-85d671dbce23" />
-</center>
+<p align="center">
+<img width="300" alt="GlobalProtect Openconect" src="https://github.com/user-attachments/assets/2fb6116c-dc57-43f2-af75-9c3d97ab7122" />
+</p>
 
 Configuration file: `/etc/gpservice/gp.conf`.
 
